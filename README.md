@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <h1 align="center"> Little Lemon  </h1>
 
 <p align="center">
@@ -18,3 +19,6 @@ This project was developed with the following technologies:
 - Git and Github
 - Figma
 
+=======
+# final_project
+>>>>>>> fcba458a3d30d4df51065d73b64751ef7ab97813
